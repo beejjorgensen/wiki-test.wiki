@@ -9,3 +9,5 @@ Some stuff.
     main() {
         return 0;
     }
+
+[[Subpage 1|Subpage 1]]
