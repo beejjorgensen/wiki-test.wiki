@@ -10,4 +10,4 @@ Some stuff.
         return 0;
     }
 
-[[Subpage 1|Subpage 1]]
+[[Subpage 1|Sub page 1]]
