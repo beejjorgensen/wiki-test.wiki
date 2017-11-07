@@ -5,6 +5,7 @@ Some stuff.
 * more stuff
 * and more
 
+<!-- -->
     main() {
         return 0;
     }
