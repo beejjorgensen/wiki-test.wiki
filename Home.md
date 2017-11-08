@@ -12,3 +12,16 @@ Enter the search text in the top-of-page search bar. On the results page, click 
 
 This link gets you to the Wikis subtab directly, after which you have to type a search term up top: https://github.com/beejjorgensen/wiki-test/search?type=Wikis&utf8=%E2%9C%93
 
+## Cloning the Wiki Repo
+
+1. Go back to the main repo page (the `<> Code` tab).
+2. Copy the clone ssh URL
+3. Add the word `wiki` into end of the URL, like so: `git@github.com:beejjorgensen/wiki-test.wiki.git`
+
+## Subdirectories in the Repo
+
+Although the wiki displays as flat, you can have subdirectories. However, you must make them from the command line in a clone of the wiki.
+
+*TODO*: Do sidebars and footers exist on a per-directory basis?
+
+## 
