@@ -16,7 +16,7 @@ This link gets you to the Wikis subtab directly, after which you have to type a 
 
 1. Go back to the main repo page (the `<> Code` tab).
 2. Copy the clone ssh URL
-3. Add the word `wiki` into end of the URL, like so: `git@github.com:beejjorgensen/wiki-test.wiki.git`
+3. Add the word `.wiki` just before the `.git`, like so: `git@github.com:beejjorgensen/wiki-test.wiki.git`
 
 ## Subdirectories in the Repo
 
