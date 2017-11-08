@@ -1,20 +1,14 @@
-# Welcome to the wiki-test wiki
+# Beej's GitHub Wiki HOWTO
 
-Some stuff.
+## Searching
 
-* more stuff
-* and more
+### By Page Title
 
-<!-- -->
-    main() {
-        return 0;
-    }
+Type in the "Pages" bar on the right to search by page title.
 
-[[Subpage 1|Sub page 1]]
+### By Page Content
 
-Read the Docs hosts documentation, making it fully searchable and easy to find. You can import your docs using any major version control system, including Mercurial, Git, Subversion, and Bazaar. We support webhooks so your docs get built when you commit code. There's also support for versioning so you can build docs from tags and branches of your code in your repository.
+Enter the search text in the top-of-page search bar. On the results page, click the "Wikis" subtab.
 
-Hosting documentation is free and simple, read our guide to get started!
-
-Read the Docs is community supported. It depends on users like you to contribute to development, support, and operations. You can learn more about how to contribute in our docs. Thanks so much to our wonderful community team who helps us run the site. Read the Docs wouldn't be possible without them. Please consider joining today, as we always need more contributors to the project.
+This link gets you to the Wikis subtab directly, after which you have to type a search term up top: https://github.com/beejjorgensen/wiki-test/search?type=Wikis&utf8=%E2%9C%93
 
