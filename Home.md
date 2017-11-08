@@ -1,5 +1,36 @@
 # Beej's GitHub Wiki HOWTO
 
+## Questions
+
+* Does this actually work well with our workflow?
+* How does it mesh into the `README.md`'s we have in the assignment/code skeleton repos?
+* Is it easier to use and maintain than Google Docs?
+
+## Good Stuff
+
+Syntax highlighting:
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+   printf("Hello, world!\n");
+   return 0;
+}
+```
+Pages written in markdown.
+
+Can clone the wiki and edit markdown in the editor of your choice.
+
+## Bad stuff
+
+A little clunky on searching; see below.
+
+Can't make subdirs from within the UI; need to clone and do it from the command line.
+
+Inserting images not as smooth as in the main repo markdown files.
+
 ## Searching
 
 ### By Page Title
@@ -31,3 +62,19 @@ Even though it's possible to add custom sidebars and footers in subdirectories, 
 ![Learn!](https://github.com/beejjorgensen/wiki-test/blob/master/wiki-images/learn-goddammit.jpg)
 
 `![Learn!](https://github.com/beejjorgensen/wiki-test/blob/master/wiki-images/learn-goddammit.jpg)`
+
+## References
+
+[GitHub wiki help](https://help.github.com/articles/about-github-wikis/)
+
+[Adding Images to Wikis](https://help.github.com/articles/adding-images-to-wikis/)
+
+[Beginner's Guide to GitHub Wiki](https://guides.github.com/features/wikis/)
+
+[GitHub wiki reference](https://help.github.com/categories/wiki/)
+
+[Viewing wiki change history](https://help.github.com/articles/viewing-a-wiki-s-history-of-changes/)
+
+[Cloning wiki repo via ssh](https://stackoverflow.com/questions/42493135/is-it-possible-to-access-a-github-wiki-via-ssh)
+
+
