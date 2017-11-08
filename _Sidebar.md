@@ -1,1 +1,1 @@
-This is a custom sidebar. 2
+This is a custom sidebar.
