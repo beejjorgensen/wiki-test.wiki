@@ -22,6 +22,8 @@ This link gets you to the Wikis subtab directly, after which you have to type a 
 
 Although the wiki displays as flat, you can have subdirectories. However, you must make them from the command line in a clone of the wiki.
 
-*TODO*: Do sidebars and footers exist on a per-directory basis?
+Even though it's possible to add custom sidebars and footers in subdirectories, it's not recommended. The web UI is hardcoded to overwrite the root header/sidebar file, even if you edit one in a subdirectory.
 
-## 
+## Inserting Images
+
+[Adding Images to Wikis](https://help.github.com/articles/adding-images-to-wikis/) (GitHub help)
